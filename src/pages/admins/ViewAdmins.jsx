@@ -1,5 +1,5 @@
 import { useState, useMemo } from "react";
-import { AnimatePresence } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { Filter, X, Users, UserPlus } from "lucide-react";
 
 import { hasActiveFilters, getActiveFiltersDisplay } from "@/api/utils/filterHelper";
